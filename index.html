@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bio Generator Pro - TechPatraa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#141e30,#243b55);color:#fff;min-height:100vh;}
+.header{text-align:center;padding:15px;background:rgba(0,0,0,0.4);font-size:20px;font-weight:bold;}
+.page{max-width:700px;margin:auto;padding:20px;}
+.ad-slot{width:100%;text-align:center;padding:10px;background:rgba(0,0,0,0.2);margin-bottom:16px;border-radius:10px;}
+.card{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);border-radius:18px;padding:24px;box-shadow:0 8px 32px rgba(0,0,0,0.3);}
+.sec-title{font-size:11px;color:#6a8aaa;font-weight:600;text-transform:uppercase;letter-spacing:.8px;margin-bottom:8px;}
+.fields-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;}
+.field{display:flex;flex-direction:column;gap:4px;}
+.field.full{grid-column:1/-1;}
+.field label{font-size:12px;color:#94a3b8;}
+.field input,.field textarea,.field select{background:rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.12);border-radius:10px;color:#fff;padding:9px 12px;font-size:13px;font-family:'Inter',sans-serif;outline:none;transition:border-color .2s;width:100%;}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:#3b82f6;}
+.field input::placeholder,.field textarea::placeholder{color:#4b6080;}
+select option{background:#1a2a3a;}
+.style-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;}
+.stab{flex:1;min-width:80px;padding:8px 6px;border-radius:10px;border:1px solid rgba(255,255,255,0.12);background:rgba(0,0,0,0.25);color:#6a8aaa;font-size:12px;font-weight:600;text-align:center;cursor:pointer;transition:all .2s;}
+.stab:hover{border-color:#3b82f6;color:#93c5fd;}
+.stab.active{background:linear-gradient(135deg,#1d4ed8,#3b82f6);color:#fff;border-color:transparent;}
+.length-row{display:flex;gap:8px;margin-bottom:16px;}
+.lbtn{flex:1;padding:7px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);background:rgba(0,0,0,0.25);color:#6a8aaa;font-size:12px;font-weight:600;text-align:center;cursor:pointer;transition:all .2s;}
+.lbtn.active{background:rgba(99,102,241,.25);border-color:#6366f1;color:#a5b4fc;}
+.btn-gen{width:100%;padding:14px;border:none;border-radius:12px;font-size:15px;font-weight:700;font-family:'Inter',sans-serif;cursor:pointer;background:linear-gradient(180deg,#3b82f6 0%,#1d4ed8 100%);color:#fff;box-shadow:0 6px 0 #1a3ea0,0 8px 20px rgba(37,99,235,.3);transition:transform .1s,box-shadow .1s;margin-bottom:16px;}
+.btn-gen:hover{background:linear-gradient(180deg,#60a5fa,#3b82f6);}
+.btn-gen:active{transform:translateY(4px);box-shadow:0 2px 0 #1a3ea0;}
+.output-box{background:rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:16px;min-height:100px;font-size:14px;line-height:1.7;color:#e2e8f0;white-space:pre-wrap;margin-bottom:12px;}
+.output-empty{color:#2a3a5c;font-size:13px;text-align:center;padding:20px 0;}
+.char-counter{font-size:11px;color:#4b6080;text-align:right;margin-bottom:8px;}
+.char-counter span{color:#60a5fa;font-weight:600;}
+.action-row{display:flex;gap:8px;}
+.action-row button{flex:1;padding:11px;border:none;border-radius:10px;font-size:13px;font-weight:600;font-family:'Inter',sans-serif;cursor:pointer;transition:all .15s;}
+.btn-copy{background:linear-gradient(180deg,#10b981,#059669);color:#fff;box-shadow:0 4px 0 #047857;}
+.btn-copy:active{transform:translateY(3px);box-shadow:0 1px 0 #047857;}
+.btn-dl{background:linear-gradient(180deg,#6366f1,#4f46e5);color:#fff;box-shadow:0 4px 0 #3730a3;}
+.btn-dl:active{transform:translateY(3px);box-shadow:0 1px 0 #3730a3;}
+.divider{border:none;border-top:1px solid rgba(255,255,255,.07);margin:16px 0;}
+</style>
+</head>
+<body>
+
+<div class="header">✍ Bio Generator Pro — TechPatraa</div>
+
+<div class="page">
+
+  <!-- Top Ad -->
+  <div class="ad-slot">
+    <script>
+      atOptions = {
+        'key' : '40481fbfeb3ccbe3f4d81eba78ba36e8',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highperformanceformat.com/40481fbfeb3ccbe3f4d81eba78ba36e8/invoke.js"></script>
+  </div>
+
+  <div class="card">
+
+    <!-- Fields -->
+    <div class="sec-title">Your Details</div>
+    <div class="fields-grid">
+      <div class="field">
+        <label>Name *</label>
+        <input id="name" placeholder="e.g. Mukul Sharma">
+      </div>
+      <div class="field">
+        <label>Profession *</label>
+        <input id="job" placeholder="e.g. Web Developer">
+      </div>
+      <div class="field full">
+        <label>Skills *</label>
+        <input id="skills" placeholder="e.g. HTML, CSS, JavaScript, React">
+      </div>
+      <div class="field">
+        <label>Experience</label>
+        <input id="exp" placeholder="e.g. 3 years">
+      </div>
+      <div class="field">
+        <label>Industry</label>
+        <input id="industry" placeholder="e.g. Tech, Finance">
+      </div>
+      <div class="field full">
+        <label>Goal / Focus</label>
+        <input id="goal" placeholder="e.g. Building impactful web products">
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Style -->
+    <div class="sec-title">Bio Style</div>
+    <div class="style-tabs">
+      <div class="stab active" data-style="professional" onclick="setStyle(this)">💼 Professional</div>
+      <div class="stab" data-style="casual" onclick="setStyle(this)">😊 Casual</div>
+      <div class="stab" data-style="short" onclick="setStyle(this)">⚡ Short</div>
+      <div class="stab" data-style="linkedin" onclick="setStyle(this)">🔗 LinkedIn</div>
+      <div class="stab" data-style="instagram" onclick="setStyle(this)">📸 Instagram</div>
+      <div class="stab" data-style="twitter" onclick="setStyle(this)">🐦 Twitter/X</div>
+    </div>
+
+    <!-- Length -->
+    <div class="sec-title">Bio Length</div>
+    <div class="length-row">
+      <div class="lbtn active" data-len="short" onclick="setLen(this)">Short</div>
+      <div class="lbtn" data-len="medium" onclick="setLen(this)">Medium</div>
+      <div class="lbtn" data-len="long" onclick="setLen(this)">Long</div>
+    </div>
+
+    <!-- Generate -->
+    <button class="btn-gen" onclick="generateBio()">✨ Generate Bio</button>
+
+    <!-- Output -->
+    <div class="sec-title">Generated Bio</div>
+    <div class="char-counter" id="charCounter" style="display:none">Characters: <span id="charCount">0</span></div>
+    <div class="output-box" id="output">
+      <div class="output-empty">Fill in your details and click Generate ✨</div>
+    </div>
+
+    <div class="action-row">
+      <button class="btn-copy" onclick="copyBio(this)">📋 Copy Bio</button>
+      <button class="btn-dl" onclick="downloadTXT()">⬇ Download TXT</button>
+    </div>
+
+  </div>
+
+  <!-- Bottom Ad -->
+  <div class="ad-slot" style="margin-top:16px;">
+    <script async="async" data-cfasync="false"
+      src="https://pl29703535.effectivecpmnetwork.com/d6326e2bc11513c8d9ebfbc2f5913f5f/invoke.js"></script>
+    <div id="container-d6326e2bc11513c8d9ebfbc2f5913f5f"></div>
+  </div>
+
+</div>
+
+<script>
+let currentStyle = 'professional';
+let currentLen = 'short';
+
+function setStyle(el){
+  document.querySelectorAll('.stab').forEach(x=>x.classList.remove('active'));
+  el.classList.add('active');
+  currentStyle = el.dataset.style;
+}
+
+function setLen(el){
+  document.querySelectorAll('.lbtn').forEach(x=>x.classList.remove('active'));
+  el.classList.add('active');
+  currentLen = el.dataset.len;
+}
+
+function generateBio(){
+  const name   = document.getElementById('name').value.trim();
+  const job    = document.getElementById('job').value.trim();
+  const skills = document.getElementById('skills').value.trim();
+  if(!name || !job || !skills){
+    alert('Name, Profession aur Skills zaroori hain!');
+    return;
+  }
+  const exp      = document.getElementById('exp').value.trim();
+  const industry = document.getElementById('industry').value.trim();
+  const goal     = document.getElementById('goal').value.trim();
+  const skillArr = skills.split(',').map(s=>s.trim());
+  const topSkills = skillArr.slice(0,3).join(', ');
+  let bio = '';
+
+  if(currentStyle === 'professional'){
+    if(currentLen === 'short'){
+      bio = `${name} is a ${job} skilled in ${topSkills}.`;
+      if(goal) bio += ` Currently focused on ${goal}.`;
+    } else if(currentLen === 'medium'){
+      bio = `${name} is a dedicated ${job} with expertise in ${topSkills}.`;
+      if(exp) bio += ` With ${exp} of professional experience,`;
+      if(industry) bio += ` working in the ${industry} industry,`;
+      bio += ` ${name} brings a results-driven approach to every project.`;
+      if(goal) bio += ` Currently focused on ${goal}.`;
+    } else {
+      bio = `${name} is a highly skilled ${job} with deep expertise in ${skills}.`;
+      if(exp) bio += ` With ${exp} of hands-on experience,`;
+      if(industry) bio += ` operating in the ${industry} industry,`;
+      bio += ` ${name} consistently delivers high-quality results.`;
+      if(goal) bio += ` Currently focused on ${goal}.`;
+      bio += ` Passionate about continuous learning and professional growth.`;
+    }
+  }
+  else if(currentStyle === 'casual'){
+    if(currentLen === 'short'){
+      bio = `Hey! I'm ${name}, a ${job} who loves ${topSkills}.`;
+    } else if(currentLen === 'medium'){
+      bio = `Hey! I'm ${name}, a ${job} who loves working with ${topSkills}.`;
+      if(exp) bio += ` I've been doing this for ${exp} now.`;
+      if(goal) bio += ` These days I'm all about ${goal}.`;
+    } else {
+      bio = `Hey there! I'm ${name}, a passionate ${job} who loves working with ${topSkills}.`;
+      if(exp) bio += ` I've been in this game for ${exp} and loving every bit of it.`;
+      if(industry) bio += ` I work in the ${industry} space.`;
+      if(goal) bio += ` Right now I'm all about ${goal}.`;
+      bio += ` Always up for a good challenge — let's connect! 🤝`;
+    }
+  }
+  else if(currentStyle === 'short'){
+    bio = `${name} | ${job} | ${topSkills}`;
+    if(goal) bio += ` | ${goal}`;
+  }
+  else if(currentStyle === 'linkedin'){
+    if(currentLen === 'short'){
+      bio = `${job} | ${topSkills}${exp?' | '+exp+' exp':''}\n\n${name} — results-driven professional.`;
+    } else if(currentLen === 'medium'){
+      bio = `${job} | ${topSkills}${exp?' | '+exp+' experience':''}\n\n${name} specialises in ${skills}.`;
+      if(industry) bio += ` Working in the ${industry} space.`;
+      if(goal) bio += `\n\n🎯 ${goal}`;
+    } else {
+      bio = `${job} | ${topSkills}${exp?' | '+exp+' experience':''}\n\n${name} is a ${job} specialising in ${skills}.`;
+      if(industry) bio += ` With a strong background in the ${industry} industry,`;
+      bio += ` ${name} is known for delivering impactful work.`;
+      if(goal) bio += `\n\n🎯 Goal: ${goal}`;
+      bio += `\n\n💡 Open to new opportunities and collaborations.`;
+    }
+  }
+  else if(currentStyle === 'instagram'){
+    bio = `✨ ${name}\n📌 ${job}\n💡 ${topSkills}`;
+    if(goal) bio += `\n🚀 ${goal}`;
+    if(industry) bio += `\n🏢 ${industry}`;
+    if(currentLen === 'long') bio += `\n👇 Let's connect!`;
+  }
+  else if(currentStyle === 'twitter'){
+    let t = `${name} | ${job} | ${topSkills}`;
+    if(goal) t += ` | ${goal}`;
+    if(currentLen === 'long' && industry) t += ` | ${industry}`;
+    bio = t.length > 160 ? t.substring(0,157)+'...' : t;
+  }
+
+  document.getElementById('output').textContent = bio;
+  const cc = document.getElementById('charCounter');
+  cc.style.display = 'block';
+  document.getElementById('charCount').textContent = bio.length;
+}
+
+function copyBio(btn){
+  const text = document.getElementById('output').textContent;
+  if(!text || text.includes('Fill in your details')){ alert('Pehle bio generate karo!'); return; }
+  navigator.clipboard.writeText(text);
+  btn.textContent = '✅ Copied!';
+  setTimeout(()=>btn.textContent='📋 Copy Bio', 2000);
+}
+
+function downloadTXT(){
+  const text = document.getElementById('output').textContent;
+  if(!text || text.includes('Fill in your details')){ alert('Pehle bio generate karo!'); return; }
+  const blob = new Blob([text],{type:'text/plain'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'bio-techpatraa.txt';
+  a.click();
+}
+</script>
+</body>
+</html>
